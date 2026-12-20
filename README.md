@@ -22,6 +22,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Business and landing pages](#business-and-landing-pages)
 - [Documentation](#documentation)
 - [Portfolios and resumes](#portfolios-and-resumes)
+- [Shops](#shops)
 - [Contributing](#contributing)
 
 ## Blogs
@@ -44,6 +45,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Brasswick](https://github.com/dreamr-design/brasswick-eleventy) - A specialty coffee roaster.
 - [Chobble Template](https://github.com/chobbledotcom/chobble-template) - Small business site assembled from YAML content blocks, with products, reviews and a quote form.
 - [Electric Lime](https://github.com/freshjuice-dev/electric-lime-11ty-starter) - Marketing site and blog in Tailwind CSS and Alpine.js, with search and a high contrast mode.
+- [Merrow](https://github.com/dreamr-design/merrow-eleventy) - A luxury real estate brokerage: listings, services, fees.
 - [Venture](https://github.com/CloudCannon/venture-eleventy-template) - Site for a local business with services and pricing blocks, set up for editing in CloudCannon.
 - [ZeroPoint](https://github.com/MWDelaney/ZeroPoint) - Bare site to build your own design on, with search included and a blog you can switch on.
 
@@ -57,6 +59,11 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Halide](https://github.com/danurbanowicz/halide) - Image portfolio with a dark mode, no client framework and optional editing in Tina CMS.
 - [Monochrome](https://github.com/mesinkasir/monochrome11ty) - Black and white photographer's site with a gallery, an archive and a contact section.
 - [Niepce](https://github.com/GoOz/Niepce) - Photo portfolio sorted by category and series, with an optional slideshow splash screen.
+
+## Shops
+
+- [Anther](https://github.com/dreamr-design/anther-eleventy) - An editorial flower studio: weekly subscriptions, events, and workshops.
+- [Sublevel](https://github.com/dreamr-design/sublevel-eleventy) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 
 <!-- awesome:footer -->
 ## Contributing
