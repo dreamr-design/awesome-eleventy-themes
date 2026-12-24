@@ -46,6 +46,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Chobble Template](https://github.com/chobbledotcom/chobble-template) - Small business site assembled from YAML content blocks, with products, reviews and a quote form.
 - [Electric Lime](https://github.com/freshjuice-dev/electric-lime-11ty-starter) - Marketing site and blog in Tailwind CSS and Alpine.js, with search and a high contrast mode.
 - [Merrow](https://github.com/dreamr-design/merrow-eleventy) - A luxury real estate brokerage: listings, services, fees.
+- [Otterlight](https://github.com/dreamr-design/otterlight-eleventy) - A modern dental clinic: calm, friendly, treatment plans.
 - [Venture](https://github.com/CloudCannon/venture-eleventy-template) - Site for a local business with services and pricing blocks, set up for editing in CloudCannon.
 - [ZeroPoint](https://github.com/MWDelaney/ZeroPoint) - Bare site to build your own design on, with search included and a blog you can switch on.
 
